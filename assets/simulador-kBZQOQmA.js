@@ -1,4 +1,4 @@
-import{a as e,i as t,n,o as r,r as i,t as a}from"./index-DQeLAnUU.js";var o=`/*
+import{a as e,i as t,n,o as r,r as i,t as a}from"./index-BzoAfpgF.js";var o=`/*
  * Nucleo.gs — regras da ponte do Checklist MakubeX Studio.
  *
  * Este arquivo roda igual em 3 lugares:
