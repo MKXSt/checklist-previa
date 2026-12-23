@@ -1,5 +1,5 @@
-import{a as e,i as t,n,o as r,r as i,t as a}from"./index-CslDu4oL.js";var o=`/*
- * Nucleo.gs — regras da ponte do Checklist MakubeX Studios.
+import{a as e,i as t,n,o as r,r as i,t as a}from"./index-CV-PUA6A.js";var o=`/*
+ * Nucleo.gs — regras da ponte do Checklist MakubeX Studio.
  *
  * Este arquivo roda igual em 3 lugares:
  *   1. no Google Apps Script (dentro da planilha), junto com o Codigo.gs;
